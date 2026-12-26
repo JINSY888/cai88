@@ -187,27 +187,6 @@ Viutv,http://120.234.44.98:18180/TV00000000000000000037@HHZT
 RHK31,http://120.234.44.98:18180/TV00000000000000000019@HHZT
 RHK32,http://120.234.44.98:18180/TV00000000000000000017@HHZT
 
-台湾频道,#genre#
-中天新闻,https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
-东森新闻,https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
-中视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8
-华视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8
-民视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8
-TVBS新闻,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
-LIVE三立,https://d2jc41c1shgcol.cloudfront.net/live/setnewsrtmp/playlist.m3u8
-
-
-中视,http://220.135.241.47:8301/0.ts
-华视,http://220.135.241.47:8318/0.ts
-华视,http://220.135.241.47:8317/0.ts
-台视,http://211.72.174.95:8112/0.ts
-民视,http://211.72.174.95:8115/0.ts
-公视,http://220.135.241.47:8305/0.ts
-公视,http://211.72.174.95:8116/0.ts
-民视新闻台,http://211.72.174.95:8117/0.ts
-台视新闻,http://220.135.241.47:8314/0.ts
-中天亞洲台(MY),http://31.43.191.125:8080/restream/restream/34559
-
 
 345iptv频道,#genre#
 
