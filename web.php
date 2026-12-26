@@ -174,7 +174,14 @@ GRTN教育频道,webview://https://www.gdtv.cn/tvChannelDetail/104
 RTHK 31,https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 RTHK 32,https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
 RTHK 33,https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8
+中视经典,http://167.88.62.43:64008/0.ts
+中视菁采,http://167.88.62.43:64009/0.ts
+TVB HD,http://167.88.62.43:64012/0.ts
 
+非凡新闻,http://167.88.62.43:64018/0.ts
+新时代卫视,http://167.88.62.43:64022/0.ts
+凤凰资讯台,http://167.88.62.43:64024/0.ts
+新时代一台,http://167.88.62.43:64026/0.ts
 翡翠台HHZT,http://120.234.44.98:18180/TV00000000000000000032@HHZT
 明珠台HHZT,http://120.234.44.98:18180/TV00000000000000000035@HHZT
 无线新闻台,http://120.234.44.98:18180/TV00000000000000000034@HHZT
