@@ -177,7 +177,7 @@ RTHK 33,https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u
 中视经典,http://167.88.62.43:64008/0.ts
 中视菁采,http://167.88.62.43:64009/0.ts
 TVB HD,http://167.88.62.43:64012/0.ts
-
+CATCHPLVE HD,http://167.88.62.43:64003/0.ts
 非凡新闻,http://167.88.62.43:64018/0.ts
 新时代卫视,http://167.88.62.43:64022/0.ts
 凤凰资讯台,http://167.88.62.43:64024/0.ts
